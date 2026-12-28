@@ -23,7 +23,7 @@ class SolidUnitTest {
     }
 
     @Test
-    public void givenPayableList_whenProcessingPayroll_thenAllGetPaid() {
+    public void givenPayable_whenPaying_thenBalanceUpdates() {
         Payable payable = new SalariedWorker("john@doe.com", "John", "Doe");
         // Payable payable = new Volunteer("john@doe.com", "John", "Doe"); // wouldn't compile; Volunteer is not Payable
         payable.pay(1000.00);
