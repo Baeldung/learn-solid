@@ -12,7 +12,7 @@ public class CsvTaskExporter extends TaskExporter {
 
     @Override
     protected String formatTask(Task task) {
-        return String.format("%s,%s,%s".formatted(task.getId(), task.getName(), task.getStatus()));
+        return "%s,%s,%s".formatted(task.getId(), task.getName(), task.getStatus());
     }
 
     @Override

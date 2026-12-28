@@ -12,13 +12,13 @@ public class JsonTaskExporter extends TaskExporter {
 
     @Override
     protected String formatTask(Task task) {
-        return String.format("""
+        return """
                 {
                     "id": %s,
                     "name": "%s",
                     "status": "%s"
                 }
-            """.formatted(task.getId(), task.getName(), task.getStatus()));
+            """.formatted(task.getId(), task.getName(), task.getStatus());
     }
 
     @Override
